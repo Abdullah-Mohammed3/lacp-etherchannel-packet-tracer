@@ -110,8 +110,8 @@ The results come from Packet Tracer. This test verifies link redundancy, not mea
 
 ## Device Configs
 
-- [SW1](configs/SW1.txt)
-- [SW2](configs/SW2.txt)
+- [SW1](config/SW1.txt)
+- [SW2](config/SW2.txt)
 
 ## What I Learned
 

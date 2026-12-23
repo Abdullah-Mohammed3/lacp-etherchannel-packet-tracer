@@ -124,3 +124,4 @@ The results come from Packet Tracer. This test verifies link redundancy, not mea
 ## Tools
 
 - Cisco Packet Tracer
+- [Packet Tracer Lab File](LACP_LAB.pkt)
